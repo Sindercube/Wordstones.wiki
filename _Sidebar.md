@@ -1,6 +1,3 @@
-
-[Home](home)
-
 # Blocks
 - [Wordstone](wordstone)
 - [Drop Box](drop-box)
