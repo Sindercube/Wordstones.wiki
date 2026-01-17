@@ -1,5 +1,5 @@
-<br></br>
-- [Home](home)
+
+[Home](home)
 
 # Blocks
 - [Wordstone](wordstone)
@@ -11,4 +11,3 @@
 
 # Entities
 - [Enchanted Squid](enchanted-squid)
-<br></br>
