@@ -1,5 +1,5 @@
 
-[Home](home)
+- [Home](home)
 
 # Blocks
 - [Wordstone](wordstone)
