@@ -1,4 +1,4 @@
-Enchanted Tomes are items used to teleport to any Wordstone from any location
+Tomes are items used to teleport to any Wordstone from any location
 <img alt="image" src="https://github.com/user-attachments/assets/975cc141-8328-4d91-9ec2-bef0fbbfbead" />
 
 - Using them on a Wordstone while sneaking links the item to its location, teleporting to the linked Wordstone when used normally
