@@ -4,7 +4,7 @@
 
 # Items
 - [Enchanted Quill](enchanted-quill)
-- [Enchanted Tome](enchanted-tome)
+- [Tome](tome)
 - [Last Will](last-will)
 
 # Entities
