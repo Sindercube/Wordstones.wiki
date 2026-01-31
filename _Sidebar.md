@@ -1,6 +1,7 @@
 # Blocks
 - [Wordstone](wordstone)
 - [Drop Box](drop-box)
+- [Stele](stele)
 
 # Items
 - [Enchanted Quill](enchanted-quill)
